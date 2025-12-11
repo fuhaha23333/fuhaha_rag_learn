@@ -1,0 +1,11 @@
+# 忽略敏感配置文件 (防止 API Key 泄露)
+config.ini
+.env
+
+# 忽略巨大的数据库文件
+chroma_db/
+__pycache__/
+
+# 忽略虚拟环境 (如果有的话)
+venv/
+.venv/
